@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="620" viewBox="0 0 1400 620">
+  <rect width="1400" height="620" fill="#0b0f14"/>
+  <text x="60" y="58" fill="#edf4f7" font-family="Arial" font-size="30" font-weight="700">Four Alert States</text>
+  <text x="60" y="88" fill="#8d9aa4" font-family="Arial" font-size="16">Evidence increases from normal behavior to sustained critical evidence</text>
+  <g font-family="Arial" text-anchor="middle">
+    <rect x="60" y="160" width="290" height="300" rx="16" fill="#111820" stroke="#58d68d" stroke-width="2"/>
+    <rect x="390" y="160" width="290" height="300" rx="16" fill="#111820" stroke="#f2b84b" stroke-width="2"/>
+    <rect x="720" y="160" width="290" height="300" rx="16" fill="#111820" stroke="#ff8c42" stroke-width="2"/>
+    <rect x="1050" y="160" width="290" height="300" rx="16" fill="#111820" stroke="#ff6b6b" stroke-width="2"/>
+    <text x="205" y="215" fill="#58d68d" font-size="22" font-weight="700">NORMAL</text>
+    <text x="535" y="215" fill="#f2b84b" font-size="22" font-weight="700">WARNING</text>
+    <text x="865" y="215" fill="#ff8c42" font-size="22" font-weight="700">LEAK_DETECTED</text>
+    <text x="1195" y="215" fill="#ff6b6b" font-size="22" font-weight="700">CRITICAL</text>
+    <text x="205" y="265" fill="#edf4f7" font-size="15">No sustained anomaly</text>
+    <text x="535" y="265" fill="#edf4f7" font-size="15">ML anomaly / rule alert</text>
+    <text x="865" y="265" fill="#edf4f7" font-size="15">Sustained suspicious evidence</text>
+    <text x="1195" y="265" fill="#edf4f7" font-size="15">Strong sustained evidence</text>
+    <text x="205" y="320" fill="#8d9aa4" font-size="14">Buzzer off</text>
+    <text x="535" y="320" fill="#8d9aa4" font-size="14">Buzzer off</text>
+    <text x="865" y="320" fill="#8d9aa4" font-size="14">Two short beeps</text>
+    <text x="1195" y="320" fill="#8d9aa4" font-size="14">Rapid continuous buzzer</text>
+    <text x="205" y="375" fill="#8d9aa4" font-size="14">No action</text>
+    <text x="535" y="375" fill="#8d9aa4" font-size="14">Review / dashboard</text>
+    <text x="865" y="375" fill="#8d9aa4" font-size="14">5 min slow flow / rule</text>
+    <text x="1195" y="375" fill="#8d9aa4" font-size="14">10 min slow / rule</text>
+    <text x="865" y="405" fill="#8d9aa4" font-size="14">or 2 min high flow ML</text>
+    <text x="1195" y="405" fill="#8d9aa4" font-size="14">or 5 min high flow ML</text>
+  </g>
+  <path d="M350 310 H390" stroke="#28c7d8" stroke-width="3"/>
+  <path d="M680 310 H720" stroke="#28c7d8" stroke-width="3"/>
+  <path d="M1010 310 H1050" stroke="#28c7d8" stroke-width="3"/>
+  <text x="700" y="545" fill="#ff6b6b" font-family="Arial" font-size="16" text-anchor="middle">An anomaly is not definite proof of a leak. No automatic solenoid shutoff is implemented.</text>
+</svg>

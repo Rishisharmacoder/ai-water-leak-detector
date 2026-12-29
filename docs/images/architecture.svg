@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="620" viewBox="0 0 1400 620">
+  <rect width="1400" height="620" fill="#0b0f14"/>
+  <text x="60" y="58" fill="#edf4f7" font-family="Arial" font-size="30" font-weight="700">AI Water Leak Detection Architecture</text>
+  <text x="60" y="88" fill="#8d9aa4" font-family="Arial" font-size="16">ESP32 sensing → Python ML → ESP32 buzzer → Streamlit dashboard</text>
+  <g fill="#111820" stroke="#28c7d8" stroke-width="2">
+    <rect x="60" y="150" width="230" height="120" rx="14"/>
+    <rect x="390" y="150" width="230" height="120" rx="14"/>
+    <rect x="720" y="150" width="230" height="120" rx="14"/>
+    <rect x="1050" y="150" width="230" height="120" rx="14"/>
+    <rect x="390" y="390" width="230" height="120" rx="14"/>
+    <rect x="720" y="390" width="230" height="120" rx="14"/>
+  </g>
+  <g fill="#edf4f7" font-family="Arial" text-anchor="middle">
+    <text x="175" y="195" font-size="20" font-weight="700">ESP32 + YF-S201</text>
+    <text x="175" y="225" fill="#8d9aa4" font-size="14">Flow pulses</text>
+    <text x="175" y="248" fill="#8d9aa4" font-size="14">Total litres + rule status</text>
+    <text x="505" y="195" font-size="20" font-weight="700">USB Serial CSV</text>
+    <text x="505" y="225" fill="#8d9aa4" font-size="14">time_sec, flow_rate</text>
+    <text x="505" y="248" fill="#8d9aa4" font-size="14">total_litres, leak_status</text>
+    <text x="835" y="195" font-size="20" font-weight="700">Python ML</text>
+    <text x="835" y="225" fill="#8d9aa4" font-size="14">10 / 30 / 60 s features</text>
+    <text x="835" y="248" fill="#8d9aa4" font-size="14">Isolation Forest anomaly</text>
+    <text x="1165" y="195" font-size="20" font-weight="700">ESP32 Buzzer</text>
+    <text x="1165" y="225" fill="#8d9aa4" font-size="14">NORMAL / WARNING</text>
+    <text x="1165" y="248" fill="#8d9aa4" font-size="14">LEAK / CRITICAL</text>
+    <text x="505" y="435" font-size="20" font-weight="700">Streamlit Dashboard</text>
+    <text x="505" y="465" fill="#8d9aa4" font-size="14">Live flow and history</text>
+    <text x="505" y="488" fill="#8d9aa4" font-size="14">ML status and CSV download</text>
+    <text x="835" y="435" font-size="20" font-weight="700">Data Files</text>
+    <text x="835" y="465" fill="#8d9aa4" font-size="14">raw / processed / test</text>
+    <text x="835" y="488" fill="#8d9aa4" font-size="14">models / live_detections.csv</text>
+  </g>
+  <g stroke="#28c7d8" stroke-width="3" fill="none">
+    <path d="M290 210 H390"/>
+    <path d="M620 210 H720"/>
+    <path d="M950 210 H1050"/>
+    <path d="M835 270 V390"/>
+    <path d="M505 270 V390"/>
+    <path d="M620 450 H720"/>
+  </g>
+  <g fill="#28c7d8">
+    <circle cx="390" cy="210" r="5"/><circle cx="720" cy="210" r="5"/>
+    <circle cx="1050" cy="210" r="5"/><circle cx="835" cy="390" r="5"/>
+    <circle cx="505" cy="390" r="5"/><circle cx="720" cy="450" r="5"/>
+  </g>
+</svg>

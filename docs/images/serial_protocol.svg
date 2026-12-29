@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="620" viewBox="0 0 1400 620">
+  <rect width="1400" height="620" fill="#0b0f14"/>
+  <text x="60" y="58" fill="#edf4f7" font-family="Arial" font-size="30" font-weight="700">USB Serial Protocol</text>
+  <text x="60" y="88" fill="#8d9aa4" font-family="Arial" font-size="16">ESP32 CSV output and Python alert commands</text>
+  <rect x="60" y="150" width="540" height="320" rx="16" fill="#111820" stroke="#58d68d" stroke-width="2"/>
+  <rect x="800" y="150" width="540" height="320" rx="16" fill="#111820" stroke="#28c7d8" stroke-width="2"/>
+  <text x="330" y="205" fill="#edf4f7" font-family="Arial" font-size="22" font-weight="700" text-anchor="middle">ESP32 → Python</text>
+  <text x="1070" y="205" fill="#edf4f7" font-family="Arial" font-size="22" font-weight="700" text-anchor="middle">Python → ESP32</text>
+  <g font-family="monospace" font-size="16">
+    <text x="95" y="265" fill="#58d68d">time_sec,flow_rate,total_litres,leak_status</text>
+    <text x="95" y="300" fill="#edf4f7">1,0.00,0.000,0</text>
+    <text x="95" y="335" fill="#edf4f7">2,1.20,0.020,0</text>
+    <text x="95" y="370" fill="#edf4f7">3,1.35,0.043,0</text>
+    <text x="835" y="265" fill="#28c7d8">HEARTBEAT</text>
+    <text x="835" y="300" fill="#edf4f7">ALERT,NORMAL,1,1,0.304935,reason</text>
+    <text x="835" y="335" fill="#edf4f7">ALERT,WARNING,2,-1,-0.058593,reason</text>
+    <text x="835" y="370" fill="#edf4f7">ALERT,LEAK_DETECTED,3,-1,-0.120000,reason</text>
+    <text x="835" y="405" fill="#edf4f7">ALERT,CRITICAL,4,-1,-0.150000,reason</text>
+  </g>
+  <path d="M600 310 H800" stroke="#28c7d8" stroke-width="4"/>
+  <path d="M800 310 H600" stroke="#f2b84b" stroke-width="4"/>
+  <text x="700" y="295" fill="#8d9aa4" font-family="Arial" font-size="14" text-anchor="middle">USB Serial 115200</text>
+  <text x="700" y="535" fill="#ff6b6b" font-family="Arial" font-size="15" text-anchor="middle">Close Arduino Serial Monitor before Python live detection. COM9 cannot be opened by two apps.</text>
+</svg>

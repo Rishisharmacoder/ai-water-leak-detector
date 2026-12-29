@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="620" viewBox="0 0 1400 620">
+  <rect width="1400" height="620" fill="#0b0f14"/>
+  <text x="60" y="58" fill="#edf4f7" font-family="Arial" font-size="30" font-weight="700">ESP32 Wiring</text>
+  <text x="60" y="88" fill="#8d9aa4" font-family="Arial" font-size="16">YF-S201 flow sensor and buzzer connections</text>
+  <rect x="520" y="140" width="360" height="330" rx="18" fill="#111820" stroke="#28c7d8" stroke-width="2"/>
+  <text x="700" y="195" fill="#edf4f7" font-family="Arial" font-size="24" font-weight="700" text-anchor="middle">ESP32</text>
+  <text x="700" y="230" fill="#8d9aa4" font-family="Arial" font-size="14" text-anchor="middle">GPIO25 flow input</text>
+  <text x="700" y="255" fill="#8d9aa4" font-family="Arial" font-size="14" text-anchor="middle">GPIO26 buzzer output</text>
+  <text x="700" y="280" fill="#8d9aa4" font-family="Arial" font-size="14" text-anchor="middle">5V / GND</text>
+  <rect x="80" y="180" width="260" height="180" rx="14" fill="#111820" stroke="#58d68d" stroke-width="2"/>
+  <text x="210" y="225" fill="#edf4f7" font-family="Arial" font-size="22" font-weight="700" text-anchor="middle">YF-S201</text>
+  <text x="210" y="260" fill="#58d68d" font-family="Arial" font-size="14" text-anchor="middle">Red → ESP32 5V</text>
+  <text x="210" y="285" fill="#8d9aa4" font-family="Arial" font-size="14" text-anchor="middle">Black → ESP32 GND</text>
+  <text x="210" y="310" fill="#28c7d8" font-family="Arial" font-size="14" text-anchor="middle">Yellow → GPIO25</text>
+  <rect x="1060" y="180" width="260" height="180" rx="14" fill="#111820" stroke="#f2b84b" stroke-width="2"/>
+  <text x="1190" y="225" fill="#edf4f7" font-family="Arial" font-size="22" font-weight="700" text-anchor="middle">Buzzer</text>
+  <text x="1190" y="270" fill="#f2b84b" font-family="Arial" font-size="14" text-anchor="middle">+ → GPIO26</text>
+  <text x="1190" y="295" fill="#8d9aa4" font-family="Arial" font-size="14" text-anchor="middle">- → ESP32 GND</text>
+  <path d="M340 260 H520" stroke="#58d68d" stroke-width="3"/>
+  <path d="M340 285 H520" stroke="#8d9aa4" stroke-width="3"/>
+  <path d="M340 310 H520" stroke="#28c7d8" stroke-width="3"/>
+  <path d="M880 270 H1060" stroke="#f2b84b" stroke-width="3"/>
+  <path d="M880 295 H1060" stroke="#8d9aa4" stroke-width="3"/>
+  <text x="700" y="530" fill="#ff6b6b" font-family="Arial" font-size="15" text-anchor="middle">High-current buzzer: use transistor + separate supply. Do not drive directly from GPIO26.</text>
+</svg>
